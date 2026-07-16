@@ -1,0 +1,247 @@
+* {
+  box-sizing: border-box;
+}
+
+:root {
+  --primary: #173b57;
+  --primary-light: #235b83;
+  --accent: #d8a93c;
+  --bg: #eef3f7;
+  --card: #ffffff;
+  --text: #18303f;
+  --muted: #647785;
+  --success: #16834d;
+  --danger: #c63d3d;
+  --border: #d8e1e8;
+  --shadow: 0 18px 45px rgba(23, 59, 87, 0.14);
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  font-family: Tahoma, Arial, sans-serif;
+  background:
+    radial-gradient(circle at top right, rgba(216, 169, 60, 0.18), transparent 28rem),
+    linear-gradient(160deg, #f7fafc 0%, var(--bg) 100%);
+  color: var(--text);
+  display: flex;
+  flex-direction: column;
+}
+
+.app-shell {
+  width: min(100% - 28px, 760px);
+  margin: auto;
+  padding: 32px 0 20px;
+}
+
+.card {
+  background: var(--card);
+  border: 1px solid rgba(216, 225, 232, 0.9);
+  border-radius: 24px;
+  padding: clamp(24px, 5vw, 42px);
+  box-shadow: var(--shadow);
+}
+
+.hidden {
+  display: none !important;
+}
+
+.badge {
+  display: inline-block;
+  background: rgba(216, 169, 60, 0.18);
+  color: #7e5d0c;
+  padding: 8px 14px;
+  border-radius: 999px;
+  font-weight: 700;
+  margin-bottom: 14px;
+}
+
+h1, h2 {
+  color: var(--primary);
+  margin-top: 0;
+  line-height: 1.5;
+}
+
+h1 {
+  font-size: clamp(28px, 6vw, 46px);
+  margin-bottom: 10px;
+}
+
+.intro, .result-message {
+  color: var(--muted);
+  line-height: 1.9;
+  font-size: 1.05rem;
+}
+
+.features {
+  padding-right: 22px;
+  margin: 24px 0 30px;
+  line-height: 2;
+}
+
+.primary-btn,
+.secondary-btn {
+  width: 100%;
+  border: 0;
+  border-radius: 14px;
+  padding: 15px 18px;
+  font-size: 1rem;
+  font-weight: 700;
+  cursor: pointer;
+  transition: transform 0.15s ease, opacity 0.15s ease;
+}
+
+.primary-btn {
+  background: linear-gradient(135deg, var(--primary), var(--primary-light));
+  color: white;
+}
+
+.secondary-btn {
+  background: #eaf0f4;
+  color: var(--primary);
+}
+
+.primary-btn:hover,
+.secondary-btn:hover {
+  transform: translateY(-1px);
+}
+
+.top-row {
+  display: flex;
+  justify-content: space-between;
+  gap: 12px;
+  color: var(--muted);
+  font-size: 0.92rem;
+  margin-bottom: 12px;
+}
+
+.progress-track {
+  height: 9px;
+  background: #e7edf1;
+  border-radius: 999px;
+  overflow: hidden;
+  margin-bottom: 28px;
+}
+
+.progress-bar {
+  height: 100%;
+  width: 0;
+  background: linear-gradient(90deg, var(--accent), #f0c85f);
+  transition: width 0.25s ease;
+}
+
+#question-text {
+  font-size: clamp(20px, 4.5vw, 29px);
+  margin-bottom: 22px;
+}
+
+.answers {
+  display: grid;
+  gap: 12px;
+}
+
+.answer-btn {
+  width: 100%;
+  text-align: right;
+  background: #fff;
+  color: var(--text);
+  border: 2px solid var(--border);
+  border-radius: 14px;
+  padding: 15px 16px;
+  font-size: 1rem;
+  line-height: 1.6;
+  cursor: pointer;
+  transition: border-color 0.15s ease, background 0.15s ease;
+}
+
+.answer-btn:hover:not(:disabled) {
+  border-color: var(--primary-light);
+  background: #f7fbfe;
+}
+
+.answer-btn:disabled {
+  cursor: default;
+}
+
+.answer-btn.correct {
+  border-color: var(--success);
+  background: #e9f7ef;
+  color: #0f623a;
+}
+
+.answer-btn.wrong {
+  border-color: var(--danger);
+  background: #fcecec;
+  color: #8f2626;
+}
+
+.feedback {
+  min-height: 30px;
+  font-weight: 700;
+  margin: 18px 0;
+}
+
+.feedback.success {
+  color: var(--success);
+}
+
+.feedback.error {
+  color: var(--danger);
+}
+
+.result-card {
+  text-align: center;
+}
+
+.result-icon {
+  width: 82px;
+  height: 82px;
+  margin: 0 auto 18px;
+  border-radius: 50%;
+  display: grid;
+  place-items: center;
+  background: #e9f7ef;
+  color: var(--success);
+  font-size: 46px;
+  font-weight: 700;
+}
+
+.result-score {
+  color: var(--primary);
+  font-size: clamp(28px, 7vw, 48px);
+  font-weight: 800;
+  margin: 16px 0 8px;
+}
+
+.result-actions {
+  display: grid;
+  gap: 12px;
+  margin-top: 26px;
+}
+
+footer {
+  text-align: center;
+  color: var(--muted);
+  padding: 12px 16px 26px;
+  font-size: 0.88rem;
+}
+
+@media (max-width: 520px) {
+  .app-shell {
+    width: min(100% - 18px, 760px);
+    padding-top: 18px;
+  }
+
+  .card {
+    border-radius: 19px;
+    padding: 22px 18px;
+  }
+
+  .top-row {
+    font-size: 0.84rem;
+  }
+
+  .answer-btn {
+    padding: 13px;
+  }
+}

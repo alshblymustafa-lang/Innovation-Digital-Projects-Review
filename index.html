@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#173b57">
+  <title>اختبار البيئة الاستراتيجية</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="app-shell">
+    <section class="card" id="start-screen">
+      <div class="badge">اختبار إلكتروني</div>
+      <h1>البيئة الاستراتيجية</h1>
+      <p class="intro">اختبار اختيار من متعدد يتكون من <strong id="question-count"></strong> سؤالاً. يظهر سؤال واحد في كل مرة، وتحصل على نتيجتك فور الانتهاء.</p>
+      <ul class="features">
+        <li>متوافق مع الهاتف والحاسوب</li>
+        <li>تصحيح فوري بعد كل إجابة</li>
+        <li>حساب الدرجة والنسبة النهائية</li>
+      </ul>
+      <button class="primary-btn" id="start-btn">ابدأ الاختبار</button>
+    </section>
+
+    <section class="card hidden" id="quiz-screen">
+      <div class="top-row">
+        <span id="progress-text">السؤال 1 من 21</span>
+        <span id="score-text">الدرجة: 0</span>
+      </div>
+      <div class="progress-track" aria-hidden="true">
+        <div class="progress-bar" id="progress-bar"></div>
+      </div>
+
+      <h2 id="question-text"></h2>
+      <div id="answers" class="answers"></div>
+      <p id="feedback" class="feedback" aria-live="polite"></p>
+      <button class="primary-btn hidden" id="next-btn">السؤال التالي</button>
+    </section>
+
+    <section class="card hidden result-card" id="result-screen">
+      <div class="result-icon">✓</div>
+      <h2>اكتمل الاختبار</h2>
+      <p class="result-score" id="result-score"></p>
+      <p class="result-message" id="result-message"></p>
+      <div class="result-actions">
+        <button class="primary-btn" id="restart-btn">إعادة الاختبار</button>
+        <button class="secondary-btn" id="home-btn">العودة إلى البداية</button>
+      </div>
+    </section>
+  </main>
+
+  <footer>تم إعداد الأسئلة من ملخص محاضرة البيئة الاستراتيجية</footer>
+  <script src="questions.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
