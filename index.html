@@ -5,20 +5,20 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <meta name="theme-color" content="#02091e">
 <title>الابتكار وإدارة المشاريع الرقمية — مراجعة واختبارات</title>
-<meta name="description" content="مراجعة تفاعلية لمادة الابتكار وإدارة المشاريع الرقمية: اختيار من متعدد، صح وخطأ، سيناريوهات، وأسئلة مثالية للمحاضرات الخمس.">
+<meta name="description" content="مراجعة تفاعلية لمادة الابتكار وإدارة المشاريع الرقمية: اختيار من متعدد، صح وخطأ، سيناريوهات، وأسئلة مقالية للمحاضرات الخمس.">
 <meta property="og:type" content="website">
 <meta property="og:locale" content="ar_IQ">
 <meta property="og:site_name" content="الابتكار وإدارة المشاريع الرقمية">
 <meta property="og:title" content="الابتكار وإدارة المشاريع الرقمية — مراجعة واختبارات">
-<meta property="og:description" content="261 سؤالاً للمحاضرات الخمس: اختيار من متعدد، صح وخطأ، سيناريوهات، وأسئلة مثالية مع الإجابات.">
+<meta property="og:description" content="261 سؤالاً للمحاضرات الخمس: اختيار من متعدد، صح وخطأ، سيناريوهات، وأسئلة مقالية مع الإجابات.">
 <meta property="og:url" content="https://alshblymustafa-lang.github.io/Innovation-Digital-Projects-Review/">
-<meta property="og:image" content="https://alshblymustafa-lang.github.io/Innovation-Digital-Projects-Review/preview.jpg">
+<meta property="og:image" content="https://alshblymustafa-lang.github.io/Innovation-Digital-Projects-Review/preview.jpg?v=2">
 <meta property="og:image:type" content="image/jpeg">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="الابتكار وإدارة المشاريع الرقمية — مراجعة واختبارات">
-<meta name="twitter:image" content="https://alshblymustafa-lang.github.io/Innovation-Digital-Projects-Review/preview.jpg">
+<meta name="twitter:image" content="https://alshblymustafa-lang.github.io/Innovation-Digital-Projects-Review/preview.jpg?v=2">
 <style>
 *{box-sizing:border-box}
 :root{--bg:#02091e;--panel:#03112c;--line:#3a4966;--text:#f8f9fc;--muted:#8f9ab2;--cyan:#27c6e5;--purple:#b078ff;--green:#00a875;--red:#d52d3a}
@@ -105,7 +105,7 @@ footer{text-align:center;color:#56627d;font-size:13px;padding:0 20px 30px;line-h
 const D = window.__DATA__;
 const app = document.getElementById('app');
 const L = ["أ","ب","ج","د"];
-const NAMES = {mcq:"أسئلة الاختيار من متعدد", tf:"أسئلة الصح والخطأ", scenarios:"أسئلة السيناريو التطبيقية", essay:"الأسئلة المثالية (المقالية)"};
+const NAMES = {mcq:"أسئلة الاختيار من متعدد", tf:"أسئلة الصح والخطأ", scenarios:"أسئلة السيناريو التطبيقية", essay:"الأسئلة المقالية"};
 let lec = 0; // 0 = all
 let S = null;
 
@@ -131,7 +131,7 @@ function home(){
       <div class="stat"><strong>${c('mcq')}</strong><span>اختيار من متعدد</span></div>
       <div class="stat"><strong>${c('tf')}</strong><span>صح وخطأ</span></div>
       <div class="stat"><strong>${c('scenarios')}</strong><span>سيناريوهات</span></div>
-      <div class="stat"><strong>${c('essay')}</strong><span>أسئلة مثالية</span></div>
+      <div class="stat"><strong>${c('essay')}</strong><span>أسئلة مقالية</span></div>
     </div>
   </section>
   <div class="filter"><label>اختر نطاق المراجعة</label><div class="chips">${chips()}</div></div>
